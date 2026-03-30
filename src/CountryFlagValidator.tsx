@@ -39,7 +39,7 @@ export const CountryFlagValidator = ({
         />
       )}
 
-      <p style={{ color: isValid ? "green" : "red" }}>
+      <p className={isValid ? "green" : "red"}>
         {isValid
           ? "Password contains country code"
           : "Password must contain country code"}
